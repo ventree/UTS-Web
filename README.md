@@ -1,0 +1,1 @@
+web ini berguna untuk Comparison mobil F1 sangat cocok untuk para Fans F1, memberikan informasi dari segi detail, spesifikasi, dan teknologi masing-masing mobil F1, dapat juga memperlihatkan statistik kelebihan dan kekurangan pada perbandingan mobil, dan terdapat quiz seputar F1 bagi Fans yang ingin mengukur pemahaman tentang F1
